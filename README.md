@@ -88,11 +88,15 @@ sudo pacman -Syu
 ```
 
 ```
-sudo pacman -S blas-openblas cachyos-eac-signing-key cosmic-text-editor cpupower debugedit fakeroot gamemode krita linux-cachyos-eac mission-center octopi papirus-icon-theme pear-desktop reflector sbctl scx-tools signal-desktop steam systemd-boot-cachyos-signed xdg-user-dirs yay
+sudo pacman -S blas-openblas cachyos-eac-signing-key cosmic-text-editor cpupower debugedit fakeroot gamemode krita linux-cachyos-eac mission-center obs-studio-browser octopi papirus-icon-theme pear-desktop reflector sbctl scx-tools signal-desktop steam systemd-boot-cachyos-signed xdg-user-dirs yay
 ```
 
 > [!IMPORTANT]
 > Append `linux-cachyos-eac-nvidia-open` to the end of the command above for Nvidia GPU Systems
+
+```
+yay -Syua proton-ge-custom-bin
+```
 
 ```
 systemctl enable cpupower; systemctl enable reflector.timer; systemctl enable scx_loader
@@ -133,7 +137,7 @@ systemctl reboot --firmware-setup
 Enable Secure Boot and Exit.
 
 ```
-sudo pacman -Syyuu; sudo pacman -Scc --noconfirm; pacman -Qqd | sudo pacman -Rsu - 
+yay -Syua; sudo pacman -Syyuu; sudo pacman -Scc --noconfirm; pacman -Qqd | sudo pacman -Rsu - 
 ```
 
 # Credit
