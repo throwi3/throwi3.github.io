@@ -137,7 +137,7 @@ systemctl reboot --firmware-setup
 Enable Secure Boot and Exit.
 
 ```
-yay -Syua; sudo pacman -Syyuu; sudo pacman -Scc --noconfirm; pacman -Qqd | sudo pacman -Rsu - 
+yay -Syua; sudo pacman -Syyuu; y | sudo pacman -Scc; pacman -Qqd | sudo pacman -Rsu - 
 ```
 
 # Credit
